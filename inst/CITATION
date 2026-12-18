@@ -1,0 +1,11 @@
+bibentry(
+  bibtype = "Article",
+  title = "Goodness of fit for Bayesian generative models with applications in population genetics",
+  author = "Guillaume Le Mailloux, Paul Bastide, Jean-Michel Marin, Arnaud Estoup",
+  journal = "The Annals of Applied Statistics",
+  year = "2026",
+  volume = "20",
+  number = "4",
+  pages = "2855-2881",
+  doi = "10.1214/26-AOAS2227"
+)

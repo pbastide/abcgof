@@ -1,6 +1,6 @@
 Package: abcgof
 Title: Goodness of fit for ABC
-Version: 0.0.0.9000
+Version: 0.1.0
 Authors@R: c(
     person("Paul", "Bastide", , "paul.bastide@cnrs.fr", role = c("aut", "cre"),
            comment = c(ORCID = "0000-0002-8084-9893")),
@@ -14,7 +14,6 @@ Description: Goodness of fit for models with intractable likelihood,
 License: GPL (>= 3)
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.3.2
 LinkingTo: 
     Rcpp
 Imports: 
@@ -41,3 +40,4 @@ VignetteBuilder: knitr
 URL: https://pbastide.github.io/abcgof/
 BugReports: https://pbastide.github.io/abcgof/issues
 Language: en-US
+Config/roxygen2/version: 8.1.2

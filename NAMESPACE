@@ -19,16 +19,22 @@ export(hpgfit)
 export(norm_stats)
 export(postgfit)
 importFrom(Rcpp,sourceCpp)
-importFrom(foreach,"%do%")
-importFrom(foreach,"%dopar%")
-importFrom(glmnet,glmnet)
-importFrom(glmnet,predict.glmnet)
-importFrom(stats,coef)
-importFrom(stats,lsfit)
-importFrom(stats,mad)
-importFrom(stats,median)
-importFrom(stats,predict)
-importFrom(stats,qnorm)
-importFrom(stats,quantile)
-importFrom(stats,sd)
+importFrom(foreach,
+  "%do%",
+  "%dopar%"
+)
+importFrom(glmnet,
+  glmnet,
+  predict.glmnet
+)
+importFrom(stats,
+  coef,
+  lsfit,
+  mad,
+  median,
+  predict,
+  qnorm,
+  quantile,
+  sd
+)
 useDynLib(abcgof, .registration = TRUE)

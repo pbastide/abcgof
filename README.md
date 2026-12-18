@@ -18,7 +18,7 @@ install.packages("remotes")
 remotes::install_github(repo = "pbastide/abcgof", ref = "main")
 ```
 
-**WARNING**: This is a development version (v0.0.1). API is likely to change.
+**NOTE**: This is a development version (v0.1.0). API might change in the future.
 
 ## Documentation
 
@@ -28,5 +28,7 @@ See package documentation (references and vignettes) here: https://pbastide.gith
 
 ## Reference
 
-Le Mailloux G., Bastide, P., Marin, J-M., Estoup, A. (2024+), Goodness of Fit for Bayesian Generative Models with Applications in Population Genetics.
-
+Le Mailloux G., Bastide, P., Marin, J-M., Estoup, A. (2026), 
+Goodness of fit for Bayesian generative models with applications in population genetics.
+The Annals of Applied Statistics, 20(4):2855-2881,
+https://doi.org/10.1214/26-AOAS2227
