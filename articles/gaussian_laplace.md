@@ -83,8 +83,8 @@ sim_function
 #> function(params, ...) {
 #>     t(apply(params, 1, function(oneparam) lmom::samlmu(VGAM::rlaplace(350, location = oneparam[1], scale = oneparam[2]), nmom = 20)))
 #>   }
-#> <bytecode: 0x5615a0a4fbf8>
-#> <environment: 0x5615a0a45178>
+#> <bytecode: 0x5639483474e0>
+#> <environment: 0x56394833ca60>
 ```
 
 We then assume that we have several observed vector of statistics, that
